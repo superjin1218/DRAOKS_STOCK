@@ -1,0 +1,20 @@
+/* 내부자 거래 only. Tokens and table styles come from board.css. */
+.jump { display: flex; gap: 6px 22px; padding: 4px 0 0; overflow-x: auto; scrollbar-width: none; }
+.jump::-webkit-scrollbar { display: none; }
+.jump a { white-space: nowrap; flex: none; }
+.jump a { color: var(--muted); font-weight: 500; text-decoration: none; padding: 4px 0; border-bottom: 1px solid transparent; transition: color 0.16s var(--ease), border-color 0.16s var(--ease); }
+.jump a:hover { color: var(--ink); border-bottom-color: var(--ink); }
+.board-section .toolbar { margin-bottom: 4px; }
+.section-info { margin: 10px 0 12px; min-height: 1.5em; }
+.is-loading { opacity: 0.55; transition: opacity 0.15s var(--ease); }
+.btn.ghost { background: var(--surface); color: var(--ink); border: 1px solid var(--line-strong); }
+.btn.ghost:hover:not(:disabled) { background: #eceee9; }
+.detail-tools { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; margin-top: 18px; }
+.cell-sector > button { display: flex; flex-direction: column; gap: 1px; }
+.cell-stock > a { display: flex; flex-direction: column; gap: 1px; }
+.cell-sector > button span { max-width: 36ch; }
+.times { color: var(--muted); font-weight: 500; }
+.method ul { margin: 0; padding-left: 18px; display: grid; gap: 6px; }
+@media (max-width: 720px) {
+  .jump { gap: 2px 18px; }
+}

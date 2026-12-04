@@ -1,0 +1,20 @@
+/* 수급체크 only. Tokens and table styles come from board.css. */
+.banner { margin-top: 22px; padding: 14px 0 14px 18px; border-left: 3px solid var(--accent); display: grid; gap: 6px; }
+.banner .hero-name { font-size: var(--text-lg); font-weight: 650; letter-spacing: -0.02em; text-decoration: none; }
+.banner .hero-name:hover { text-decoration: underline; text-underline-offset: 3px; }
+.banner p { color: var(--muted); max-width: 78ch; }
+.banner .link-btn { justify-self: start; }
+#controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin-top: 10px; }
+#controls:empty { display: none; }
+#ranks { margin-top: 20px; }
+#ranks > .table-wrap { max-height: none; }
+.rank-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 20px; margin-bottom: 12px; }
+.cell-sector > button { display: flex; flex-direction: column; gap: 1px; }
+.cell-stock > a { display: flex; flex-direction: column; gap: 1px; }
+.cell-sector > button span { max-width: 34ch; }
+.state { color: var(--muted); }
+.detail .state-line { margin: 6px 0 0; }
+.detail-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-top: 16px; }
+.detail-tools { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; margin-top: 18px; }
+.excluded-list { margin-top: 14px; }
+.excluded-list a { margin-right: 10px; }

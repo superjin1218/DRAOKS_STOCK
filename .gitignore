@@ -1,0 +1,12 @@
+.local/
+.cache/
+.market-cache/
+.venv/
+.pytest_cache/
+__pycache__/
+*.pyc
+
+data/
+output/
+debug.log
+*.log

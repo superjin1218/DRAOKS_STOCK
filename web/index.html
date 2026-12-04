@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="ko" data-page="landing">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <title>DRAKOS</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%23191919'/%3E%3Cpath d='M9 6h7c13 0 13 20 0 20H9zm5 3v14h2c7 0 7-14 0-14z' fill='white'/%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="/style.css" />
+    <script src="/plots.js" defer></script>
+    <script src="/workbench.js" defer></script>
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#company">본문으로 이동</a>
+    <aside class="sidebar">
+      <a class="brand" href="/" aria-label="DRAKOS 검색 홈">DRAKOS</a>
+      <button
+        class="mobile-menu icon-button"
+        aria-expanded="false"
+        aria-label="메뉴 열기"
+        data-icon="menu"
+      ></button>
+      <nav class="issuer-nav" aria-label="리서치 메뉴">
+        <a href="#company" class="active" aria-current="location"><i data-icon="overview"></i>기업 개요</a>
+        <a href="#financials"><i data-icon="chart"></i>재무 추이</a>
+        <a href="#markets"><i data-icon="graph"></i>사업과 경쟁사</a>
+        <a href="#indicators"><i data-icon="activity"></i>외부 지표</a>
+        <a href="#evidence"><i data-icon="book"></i>공시 분석</a>
+        <a href="#peers"><i data-icon="people"></i>경쟁사 가치평가</a>
+        <a href="#shareholders"><i data-icon="chart"></i>주주환원</a>
+        <a href="#outlook"><i data-icon="chart"></i>실적 전망·컨센서스</a>
+        <a href="#insiders"><i data-icon="activity"></i>내부자 거래</a>
+        <a href="#governance"><i data-icon="people"></i>지배구조</a>
+        <a href="#research"><i data-icon="chat"></i>AI 리서치</a>
+        <div class="nav-rule"></div>
+        <button data-open="taxonomy"><i data-icon="book"></i>업종 탐색·분류 기준표</button>
+        <button data-work="coverage"><i data-icon="table"></i>조사·데이터 현황</button>
+      </nav>
+      <nav class="industry-nav" aria-label="산업 리서치 메뉴">
+        <a href="#industry-overview"><i data-icon="graph"></i>산업 개요</a>
+        <a href="#industry-indicators"><i data-icon="activity"></i>산업 지표</a>
+        <a href="#industry-members"><i data-icon="people"></i>소속 기업</a>
+        <a href="#industry-valuation"><i data-icon="chart"></i>가치평가 분포</a>
+        <button data-open="taxonomy"><i data-icon="book"></i>업종 탐색·분류 기준표</button>
+        <button data-work="coverage"><i data-icon="table"></i>조사·데이터 현황</button>
+      </nav>
+      <div class="sidebar-end">
+        <button data-open="settings">
+          <i data-icon="sliders"></i><span>데이터 연결</span><i data-icon="chevron"></i>
+        </button>
+      </div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar">
+        <h1 class="landing-brand">DRAKOS</h1>
+        <div class="search-wrap">
+          <i data-icon="search"></i>
+          <input
+            id="search"
+            type="search"
+            role="combobox"
+            aria-label="종목 또는 세부 업종 검색"
+            autocomplete="off"
+            aria-autocomplete="list"
+            aria-expanded="false"
+            aria-controls="suggestions"
+            placeholder="회사명, 티커 또는 세부 업종 검색"
+          />
+          <kbd aria-hidden="true">/</kbd>
+          <div id="suggestions" role="listbox" aria-label="검색 결과" hidden></div>
+        </div>
+        <div class="landing-links">
+          <a class="landing-flow" href="/flows.html">수급체크하러가기 <span aria-hidden="true">↗</span></a>
+          <a class="landing-flow" href="/insiders.html">내부자 매수·매도 체크하러가기 <span aria-hidden="true">↗</span></a>
+        </div>
+        <button class="header-tool" data-open="settings" aria-label="종목 목록 및 데이터 연결 상태">
+          <span class="status-dot"></span><span>로컬 워크스페이스</span>
+        </button>
+      </header>
+      <main id="issuer-view">
+        <div id="error" class="notice" role="alert" hidden></div>
+        <section id="company" class="overview" aria-label="기업 개요" tabindex="-1">
+          <div class="company-heading">
+            <div>
+              <div class="security-label" id="security-label"></div>
+              <h1 id="company-name">기업 리서치</h1>
+              <p id="summary" class="summary">종목 정보를 불러오는 중입니다.</p>
+              <div class="report-actions">
+                <button class="dark-button" type="button" id="company-report" disabled>
+                  <i data-icon="book"></i><span id="report-action-label">리포트 확인 중</span>
+                </button>
+                <a class="text-action" id="report-preview" hidden>PDF 보기</a>
+                <a class="text-action" id="report-download" download hidden>PDF 다운로드</a>
+                <button class="light-button" type="button" id="report-regenerate" hidden>리포트 다시 생성</button>
+                <button class="text-action" type="button" id="report-options">기준일 선택</button>
+              </div>
+              <div class="report-progress" id="report-progress" hidden>
+                <strong id="report-status" role="status"></strong>
+                <ol id="report-steps" aria-label="리포트 생성 단계"></ol>
+                <p id="report-message"></p>
+                <button class="text-action" type="button" data-open="settings" id="report-login" hidden>Codex 연결 확인</button>
+              </div>
+            </div>
+            <div class="price-panel" id="quote"></div>
+          </div>
+          <div id="company-facts" class="company-facts"></div>
+        </section>
+        <section id="financials" class="chart-section" tabindex="-1">
+          <div class="section-head">
+            <h2>재무 추이</h2>
+            <button class="text-action" id="financial-table" aria-label="재무 데이터 표 보기">
+              <i data-icon="table"></i>표 보기
+            </button>
+          </div>
+          <div id="metric-tabs" class="tabs metrics" role="group" aria-label="재무 지표"></div>
+          <form id="price-window" class="price-window">
+            <label for="price-days">이동평균·Z점수 기간</label>
+            <input id="price-days" name="days" type="number" min="1" step="1" required inputmode="numeric" value="20" list="price-periods">
+            <span>거래일</span><button type="submit" class="small-action">적용</button>
+            <datalist id="price-periods"><option value="5"></option><option value="20"></option><option value="60"></option><option value="120"></option><option value="200"></option></datalist>
+            <output id="price-window-status" aria-live="polite"></output>
+          </form>
+          <div id="reported-results" hidden></div>
+          <div class="chart-body">
+            <div class="plot-head">
+              <div>
+                <div class="metric-title" id="metric-title"></div>
+                <div class="metric-value" id="metric-value"></div>
+                <div class="metric-date" id="metric-date"></div>
+              </div>
+              <div id="period-tabs" class="segmented" role="group" aria-label="조회 기간"></div>
+            </div>
+            <div id="valuation-basis" hidden></div>
+            <p class="quarter-caption" id="quarter-caption" hidden></p>
+            <div id="main-plot" class="plot"></div>
+            <div class="chart-foot" id="chart-foot"></div>
+            <div id="verified-financials"></div>
+          </div>
+        </section>
+        <section id="markets" class="page-section" tabindex="-1">
+          <div class="section-head">
+            <h2>사업과 경쟁사</h2>
+            <button class="text-action" data-open="taxonomy"><i data-icon="book"></i>업종 탐색·분류 기준표</button>
+          </div>
+          <div id="market-content"></div>
+          <div id="business-lines"></div>
+        </section>
+        <section id="indicators" class="page-section work-section" tabindex="-1">
+          <div class="section-head">
+            <h2>외부 지표</h2>
+            <a id="indicator-download" class="text-action" download>연결 지표 CSV ↓</a>
+          </div>
+          <div id="indicator-content"></div>
+        </section>
+        <section id="evidence" class="page-section work-section" tabindex="-1">
+          <div class="section-head"><h2>공시 분석</h2></div>
+          <div id="evidence-content"></div>
+          <div id="filing-window"></div>
+        </section>
+        <section id="peers" class="page-section work-section" tabindex="-1">
+          <div class="section-head">
+            <h2>경쟁사 가치평가</h2>
+            <a id="peer-download" class="text-action" download>비교표 CSV ↓</a>
+          </div>
+          <div id="peer-content"></div>
+        </section>
+        <section id="shareholders" class="page-section work-section" tabindex="-1">
+          <div class="section-head">
+            <h2>주주환원</h2>
+            <span class="section-detail">최근 10년</span>
+          </div>
+          <div id="shareholder-content"></div>
+        </section>
+        <section id="outlook" class="page-section work-section" tabindex="-1">
+          <div class="section-head"><h2>실적 전망·컨센서스</h2></div>
+          <div id="forecast-content"></div>
+          <div id="guidance-history"></div>
+        </section>
+        <section id="insiders" class="page-section" tabindex="-1">
+          <div class="section-head">
+            <h2>내부자 거래</h2>
+            <span class="section-detail">최근 5년</span>
+          </div>
+          <div class="plot-head">
+            <div class="legend">
+              <span><b class="key buy"></b>매수</span><span><b class="key sell"></b>매도</span
+              ><span><b class="key line"></b>분기 말 PER</span><span><b class="key dash"></b>분기 말 PSR</span>
+            </div>
+            <button id="all-trades" class="text-action">거래 전체 보기</button>
+          </div>
+          <div id="insider-plot" class="plot"></div>
+          <div id="trade-detail"></div>
+          <div id="insider-activity"></div>
+        </section>
+        <section id="governance" class="page-section" tabindex="-1">
+          <div class="section-head"><h2>지배구조</h2></div>
+          <div id="governance-content"></div>
+        </section>
+        <section id="research" class="page-section" tabindex="-1">
+          <div class="section-head">
+            <h2>AI 리서치</h2>
+            <button class="text-action" data-open="settings" id="ai-status"></button>
+          </div>
+          <div class="chat-box">
+            <div id="chat-history" aria-live="polite" aria-relevant="additions text" role="log"></div>
+            <form id="chat-form">
+              <label for="question" class="visually-hidden">이 회사에 대해 질문하기</label
+              ><textarea
+                id="question"
+                rows="2"
+                maxlength="4000"
+                placeholder="이 회사에 대해 질문하세요"
+              ></textarea
+              ><button class="send" type="submit" aria-label="질문 보내기"><i data-icon="up"></i></button>
+            </form>
+          </div>
+        </section>
+        <footer><strong>DRAKOS</strong><span>미국 기업 리서치</span><a href="#company">맨 위로 ↑</a></footer>
+      </main>
+      <main id="industry-view">
+        <section id="industry-overview" class="overview" tabindex="-1">
+          <p id="industry-path" class="security-label"></p>
+          <h1 id="industry-name">산업 리서치</h1>
+          <div id="industry-children"></div>
+        </section>
+        <section id="industry-indicators" class="page-section" tabindex="-1">
+          <div class="section-head"><h2>산업 지표</h2></div>
+          <div id="industry-series"></div>
+        </section>
+        <section id="industry-members" class="page-section" tabindex="-1">
+          <div class="section-head">
+            <h2>소속 기업</h2>
+            <a id="members-download" class="text-action" download>종목 CSV ↓</a>
+          </div>
+          <div id="industry-companies"></div>
+        </section>
+        <section id="industry-valuation" class="page-section" tabindex="-1">
+          <div class="section-head">
+            <h2>가치평가 분포</h2>
+            <a id="distribution-download" class="text-action" download>분포 CSV ↓</a>
+          </div>
+          <div id="industry-multiples"></div>
+        </section>
+        <footer>
+          <strong>DRAKOS</strong><span>산업 리서치</span><a href="#industry-overview">맨 위로 ↑</a>
+        </footer>
+      </main>
+    </div>
+    <dialog id="dialog">
+      <div class="dialog-head">
+        <h2 id="dialog-title"></h2>
+        <button class="icon-button" id="close-dialog" aria-label="닫기" data-icon="x"></button>
+      </div>
+      <div id="dialog-body"></div>
+    </dialog>
+    <input type="file" id="file-input" accept=".csv,text/csv" hidden />
+    <div id="toast" class="toast" role="status" hidden></div>
+  </body>
+</html>

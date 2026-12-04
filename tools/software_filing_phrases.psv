@@ -1,0 +1,81 @@
+ticker|code|현행 SEC 사업 설명에서 확인할 문장 일부|명시된 과금 기준(선택)
+ADP|SOFT.APP.HCM.WFM|These solutions address critical client needs and include: Payroll Services, Benefits Administration, Talent Management, Workforce Management Solutions
+ADP|SOFT.APP.HCM.TALENT|These solutions address critical client needs and include: Payroll Services, Benefits Administration, Talent Management, Workforce Management Solutions
+ADSK|SOFT.APP.ERP.BIM|Revit software is built for Building Information Modeling
+ALKT|SOFT.APP.VERT.BANK|Our solution, the Alkami Digital Sales & Service Platform, consisting of the Alkami Digital Banking Platform
+APP|MEDIA.ADTECH.ACQUIRE|Axon Ads Manager, our user acquisition solution
+APPN|SOFT.APP.ERP.BPM|provides process automation technology.
+BSY|SOFT.APP.ERP.INFRACAD|MicroStation, for flexible 3D design and documentation, providing the common modeling environment upon which our applications are built
+CDW|SOFT.SERV.RESELL|We are a leading sales channel partner for many original equipment manufacturers
+CSCO|TECH.NET.WIFI|cloud-managed wireless access points and controllers, we provide customers with a powerful and intuitive converged access solution
+CSCO|TECH.NET.SWITCH|Our switching portfolio includes next-generation Cisco Smart Switches
+DUOL|SOFT.APP.VERT.LANGTEST|Duolingo English Test is an online, on-demand, high-stakes
+FIVN|SOFT.APP.CRM.SERVICE|platform for enterprise contact centers.
+FRSH|SOFT.CLOUD.ITSM|Freshservice is our unified IT and enterprise service management platform
+FRSH|SOFT.APP.CRM.SERVICE|Freshdesk is a customer service platform that helps businesses resolve issues quickly
+FSLY|SOFT.CLOUD.CDN|Provides direct programmatic control of edge delivery services to our customers
+GEN|SOFT.SEC.CONSUMERID|we offer Identity Theft protection as a premium membership service primarily through LifeLock
+GOOG|SOFT.CLOUD.IAS|Through our Google Cloud Platform and Google Workspace offerings, Google Cloud generates revenues
+GOOG|SOFT.APP.PROD.OFFICE|Through our Google Cloud Platform and Google Workspace offerings, Google Cloud generates revenues
+INTU|SOFT.APP.VERT.TAX|TurboTax delivers do-it-yourself and assisted income tax preparation products and services sold
+MANH|SOFT.APP.ERP.SUPPLY|We develop, sell, deploy, service and maintain software solutions designed to manage supply chains
+NTAP|TECH.INFRA.STOR.ARRAY|AFF C-Series provides customers with capacity-optimized flash solid state drives
+NTNX|SOFT.CLOUD.HCI|Nutanix Cloud Infrastructure (NCI) is a distributed HCI for enterprise IT applications.
+OKTA|SOFT.SEC.ID.MFA|For IT and security leaders, the Okta Platform governs the seamless and secure access
+PANW|SOFT.SEC.NET.FW|Our ML-Powered Next-Generation Firewalls
+PANW|SOFT.SEC.NET.SASE|Prisma® Access, when combined with Prisma SD-WAN, provides a comprehensive AI-powered SASE solution
+PAYX|SOFT.APP.HCM.CORE|Paychex Flex® is our proprietary HCM SaaS platform for small and medium-sized businesses.
+PEGA|SOFT.APP.ERP.BPM|With its workflow automation capabilities, the Pega Platform allows clients
+PLTR|SOFT.DATA.OPERATE|Foundry is our foundational data operations platform
+PTC|SOFT.APP.ERP.PLM|Our Windchill® PLM application suite manages all aspects of the product development lifecycle
+PTC|SOFT.APP.ERP.CAD|Our Creo® 3D CAD technology enables the digital design, testing, and modification of product models.
+QLYS|SOFT.SEC.VULN|Vulnerability Management, Detection and Response (VMDR): VMDR enables organizations
+SABR|SOFT.APP.VERT.TRAVEL|a business-to-business travel marketplace called Sabre Mosaic Marketplace
+SMCI|TECH.INFRA.SERVER|we offer an extensive portfolio of server and storage solutions for enterprise data centers
+TTAN|SOFT.APP.VERT.FIELD|We designed our platform to comprehensively address key workflows for trades businesses including call tracking, scheduling, dispatching
+TTD|MEDIA.ADTECH.DSP|We empower ad buyers to create, manage and optimize digital advertising campaigns
+TTWO|MEDIA.GAME.PUBLISH|We develop, operate, and publish products principally through Rockstar Games, 2K, and Zynga.
+VERX|SOFT.APP.VERT.INDIRECTTAX|Our tax determination solutions enable real-time calculation of indirect taxes
+WDAY|SOFT.APP.HCM.CORE|Workday’s applications and solutions, including HCM, Financial Management, Spend Management, and Planning
+WDAY|SOFT.APP.ERP.FIN|Workday’s applications and solutions, including HCM, Financial Management, Spend Management, and Planning
+WDAY|SOFT.APP.ERP.SOURCE|Workday’s applications and solutions, including HCM, Financial Management, Spend Management, and Planning
+WIX|SOFT.APP.VERT.WEBBUILD|We are a leading global cloud-based web development platform for millions of registered users and creators worldwide.
+ACIW|SOFT.APP.VERT.ISSUING|ACI Issuing™ is a digital payments issuing solution that helps issuers process card transactions
+AEYE|SOFT.APP.VERT.ACCESSIBILITY|AudioEye primarily generates revenue through the sale of subscriptions for our software-as-a-service|구독 과금
+AISP|SOFT.DATA.OPERATE|We are a robust AI-driven data management platform that solves complex data challenges for large institutions
+AMPL|SOFT.APP.CRM.WEB|we built an AI Analytics Platform designed specifically to analyze behavioral data
+ARQQ|SOFT.SEC.DATA|Arqit’s analytical and encryption solutions allow governments, militaries, communications network operators and enterprises
+AUID|TECH.DEV.BIOMETRIC|The authID Verified product allows users to confirm their identity with their facial biometric
+AVPT|SOFT.CLOUD.BACKUP|Supports business continuity and compliance through Backup-as-a-Service, ransomware recovery
+BKYI|SOFT.SEC.ID.MFA|is a leading identity and access management (IAM) platform provider enabling secure work-from-anywhere
+BL|SOFT.APP.ERP.FIN|Our Financial Close & Consolidation solutions allow customers to standardize and automate key steps
+BLKB|SOFT.APP.VERT.FUNDRAISE|Blackbaud Raiser's Edge NXT® is our flagship fundraising and relationship management solution.
+BRZE|SOFT.APP.CRM.MKT|We offer a comprehensive platform of leading edge data, AI, and interaction capabilities built for marketers
+CCLD|SOFT.APP.VERT.REVCYCLE|We provide technology-enabled revenue cycle management and a full suite of proprietary cloud-based solutions to healthcare providers
+CCSI|SOFT.APP.VERT.CLOUDFAX|our most prominent brand eFax® established over twenty-five years ago, Consensus has now evolved the service platform from pure cloud Fax
+CDLX|MEDIA.ADTECH.BANK|We are the primary provider of native bank channel digital advertising to many of our FI partners.
+CLMB|SOFT.SERV.RESELL|Through our Distribution segment, we sell a wide variety of technology products from a broad range of software vendors and manufacturers
+CRNC|SOFT.DATA.VOICE|Cerence xUI, our hybrid automotive AI platform, brings LLM orchestration to the entire assistant
+EXFY|SOFT.APP.ERP.EXPENSE|Expensify is a leading cloud-based expense management software platform
+GLBE|SOFT.APP.VERT.COMMERCE|we power Shopify Managed Markets, a cross-border solution that enables Shopify merchants
+HCAT|SOFT.APP.VERT.HEALTHDATA|We are a leading provider of data and analytics technology and services to healthcare organizations.
+HSTM|SOFT.APP.VERT.LEARN|Our underlying solutions are comprised primarily of SaaS, subscription-based applications that are used by healthcare organizations|구독 과금
+KARO|SOFT.APP.VERT.FLEET|With fleet management, mobile asset accounting, workforce management, and a broad set of additional software features
+KLTR|MEDIA.VIDEOHOST|we provide a unified, enterprise-grade, API-first platform that enables tightly integrated live, real-time, and on-demand video
+MGNI|MEDIA.ADTECH.SSP|We also provide a software solution called Demand Manager that helps desktop and mobile sellers manage all of their header-bidding advertising inventory
+MQ|SOFT.APP.VERT.ISSUING|Customers can launch and manage their own card programs, issue cards, and authorize and settle payment transactions quickly using our platform.
+MTCH|MEDIA.SOCIAL.DATING|Pairs launched in 2012 and is a leading provider of online dating services in Japan
+NEXN|MEDIA.ADTECH.DSP|We offer a self-service DSP solution that enables advertisers and their agencies to efficiently plan
+NTSK|SOFT.SEC.NET.SASE|Combining our SD-WAN product at the network edge with our Security Service Edge
+OPRA|SOFT.APP.PROD.BROWSER|We provide a unique variety of carefully tailored browsers, made for consumers
+PRGS|SOFT.DEV.APPPLATFORM|Progress OpenEdge: An application development platform for running business-critical applications
+RPD|SOFT.SEC.SOC|Incident Command is our new next-generation SIEM and Extended Detection and Response
+RUM|MEDIA.VIDEOHOST|Rumble Video provides a platform for creators to benefit from our growing advertising business
+RXT|SOFT.DATA.NOSQL|Our PaaS offers include RXDB (a privately hosted Database-as-a-Service solution specializing in High Availability NoSQL databases)
+SAIL|SOFT.SEC.ID.MFA|Identity Security Cloud is our cloud-based identity security solution, which allows organizations to centrally discover, manage, and secure all enterprise identity types
+SHOP|SOFT.APP.VERT.COMMERCE|business is designed to empower our merchants by offering a comprehensive, multi-channel commerce platform
+SOUN|SOFT.DATA.VOICE|we offer tools to build a highly accurate and responsive voice user interface.
+SPT|SOFT.APP.CRM.SOCIAL|We provide tools to route and assign messages, and to measure the performance of our customer’s customer service efforts through social media.
+SRAD|SOFT.DATA.SPORT|We provide reliable and comprehensive pre-match and real-time sports data
+TEAM|SOFT.APP.PROD.WORK|Jira, which enables software teams to plan, build, and ship code
+TEM|SOFT.APP.VERT.HEALTHLICENSE|These customers either pay us on a per file basis or through multi-year data licensing agreements to use our de-identified patient database.|파일별 과금 또는 다년 데이터 이용 계약
